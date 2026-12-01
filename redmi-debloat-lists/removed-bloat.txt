@@ -1,0 +1,12 @@
+com.miui.daemon
+com.xiaomi.discover
+com.miui.videoplayer
+com.miui.player
+com.miui.miservice
+com.miui.yellowpage
+com.mi.globalbrowser
+com.miui.cleaner
+com.mi.globalminusscreen
+com.facebook.appmanager
+com.facebook.services
+com.facebook.system

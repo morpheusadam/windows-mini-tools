@@ -1,0 +1,7 @@
+watch.log
+*.log
+phone-screen.config.json
+.env
+*.db
+*.exe
+*.dll
